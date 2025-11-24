@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #05050a;
+            font-family: "Poppins", sans-serif;
+            color: #eaeaea;
+        }
+
+        nav {
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: #00eaff;
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #00eaff, #ff00d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+        }
+
+        .hero p {
+            margin-top: 10px;
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 30px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #00eaff, #ff00d4);
+            color: black;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: 600;
+        }
+
+        button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px #00eaff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 2rem;
+            color: #00eaff;
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            width: 270px;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px rgba(0, 234, 255, 0.4);
+            border-color: #00eaff;
+        }
+
+        .card h3 {
+            color: #00eaff;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>Campus Hub</nav>
+
+    <section class="hero">
+        <h1>Welcome to the Future</h1>
+        <p>Your one-stop portal for events, updates, and everything awesome.</p>
+        <button onclick="openFeature()">Explore Now</button>
+    </section>
+
+    <h2 class="section-title">What’s Inside?</h2>
+
+    <section class="cards">
+        <div class="card">
+            <h3>🚀 Tech Events</h3>
+            <p>Find latest hackathons, workshops & competitions.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Creatives</h3>
+            <p>Download posters, banners & design assets.</p>
+        </div>
+
+        <div class="card">
+            <h3>📜 Certificates</h3>
+            <p>Generate & download participant certificates.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Resources</h3>
+            <p>Roadmaps, notes, coding sheets & more.</p>
+        </div>
+    </section>
+
+    <script>
+        function openFeature() {
+            alert("This section is under development 😎🔥");
+        }
+    </script>
+
+</body>
+</html>
